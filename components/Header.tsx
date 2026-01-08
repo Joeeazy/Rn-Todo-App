@@ -21,6 +21,7 @@ const Header = () => {
     const progressPercentage = totalTodos > 0 ? (completedTodos / totalTodos) * 100 : 0;
 
 
+    
   return (
     <View style={homeStyles.header}>
       <View style={homeStyles.titleContainer}>

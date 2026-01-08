@@ -61,6 +61,7 @@ const lightColors: ColorScheme = {
   statusBarStyle: "dark-content" as const,
 };
 
+
 const darkColors: ColorScheme = {
   bg: "#0f172a",
   surface: "#1e293b",
