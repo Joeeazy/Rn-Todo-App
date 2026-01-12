@@ -1,4 +1,6 @@
 import { createSettingsStyles } from '@/assets/styles/settings.styles';
+import DangerZone from '@/components/DangerZone';
+import Preferences from '@/components/Preferences';
 import ProgressStats from '@/components/ProgressStats';
 import useTheme from '@/hooks/useTheme';
 import { Ionicons } from '@expo/vector-icons';
@@ -9,7 +11,7 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 
 const settingsScreen = () => {
 
-  const {colors, toggleDarkMode} = useTheme();
+  const {colors} = useTheme();
   const settingsStyles = createSettingsStyles(colors);
 
   return (
@@ -33,6 +35,10 @@ const settingsScreen = () => {
           showsVerticalScrollIndicator={false}
         >
           <ProgressStats />
+
+          <Preferences />
+
+          <DangerZone />
         </ScrollView>
      
       </SafeAreaView>
